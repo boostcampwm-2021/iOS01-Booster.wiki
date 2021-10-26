@@ -1,3 +1,5 @@
+### Info
+- [Info]()
 ### Ground Rule
 - [Ground Rule](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Ground-Rule)
 ### Backlog
