@@ -3,7 +3,6 @@ iOS 13.0
 
 ## 패키지 매니저
 - Cocoapods
-- Swift Package Manager
 
 ## 외부 라이브러리
 - SwiftLint
