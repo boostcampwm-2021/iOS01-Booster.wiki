@@ -59,3 +59,6 @@ computed property
 ## 화면(UI)
 
 Storyboard + Storyboard Reference를 활용 + Xib
+
+## 프로젝트 그룹핑 룰
+각 파일 or 모듈의 역할별로 그룹을 나눕니다.
