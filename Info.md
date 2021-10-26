@@ -13,13 +13,12 @@ iOS 13.0
 - Realm
 - Charts
 - 달력(FSCalendar)
+- Alamofire
 
 ## 사용 기술
 - UIKit
 - HealthKit
 - MapKit
-- Network -> ?
-- 
 
 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S014_김태훈 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S025_신명섭 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S050_이하원 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S060_최희주 |
 |:-:|:-:|:-:|:-:|
