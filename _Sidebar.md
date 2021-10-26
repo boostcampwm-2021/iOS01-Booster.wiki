@@ -1,3 +1,4 @@
+# Booster🚀🔥
 ### Info
 - [Info](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Info)
 ### Rule
