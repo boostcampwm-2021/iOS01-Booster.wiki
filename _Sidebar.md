@@ -12,6 +12,6 @@
 <summary>DailyScrum & 회의록</summary>
 <div markdown="1">
  <a href="https://github.com/boostcampwm-2021/iOS01-Booster/issues/1">Day1</href><br>
- <a href="https://github.com/boostcampwm-2021/iOS01-Booster/issues/2">Day2
+ <a href="https://github.com/boostcampwm-2021/iOS01-Booster/issues/2">Day2<br>
 </div>
 </details>
