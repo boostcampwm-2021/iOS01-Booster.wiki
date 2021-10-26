@@ -5,7 +5,7 @@
 <details>
 <summary>DailyScrum & 회의록</summary>
 <div markdown="1">
-Day-1
+[Day 1]()
 
 </div>
 </details>
