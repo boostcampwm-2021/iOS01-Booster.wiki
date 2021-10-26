@@ -7,14 +7,7 @@
     - 이후 저녁 회고는 자율적으로 작성합니다.
 - 주 회고는 매주 금요일 18:00 ~ 19:00에 이야기 한 내용을 바탕으로 작성합니다.
 
-## 브랜치 전략
-- Dev 브랜치에 merge 하기 위해서는 해당 파트 이외의 1인의 approve가 필요합니다.
-- [브랜치 전략 Git-flow 기본]()
-    - Dev -> 각 파트별 브랜치 -> 각 파트별 브랜치에서 개인 브랜치
-![제일 유명한거](https://i.imgur.com/H2jqQDY.png)
-
 ## 커밋 컨벤션
-
 **커밋 메세지 룰 (대괄호 없고, 소문자)**
 > `prefix: ~~~`
 KEYWORD 목록
@@ -26,7 +19,6 @@ KEYWORD 목록
 - `docs:` readme와 관련된 문서 작성 및 수정이 있을 때 사용합니다.
 
 ## 코드 컨벤션(Swift Lint)
-
 [GitHub - StyleShare/swift-style-guide: StyleShare에서 작성한 Swift 한국어 스타일 가이드](https://github.com/StyleShare/swift-style-guide#%EB%B3%80%EC%88%98)
 
 축약어 지양(btn, img 금지!)
