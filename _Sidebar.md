@@ -12,7 +12,7 @@
 <summary>DailyScrum & 회의록</summary>
 <div markdown="1">
  {
- <a href="https://github.com/boostcampwm-2021/iOS01-Booster/wiki/0%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">
+ <a href="https://github.com/boostcampwm-2021/iOS01-Booster/wiki/0%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">Day1
  }
 </div>
 </details>
