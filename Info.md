@@ -18,7 +18,3 @@ iOS 13.0
 - UIKit
 - HealthKit
 - MapKit
-
-| <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S014_김태훈 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S025_신명섭 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S050_이하원 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S060_최희주 |
-|:-:|:-:|:-:|:-:|
-| [@KTH-INHA-16](https://github.com/KTH-INHA-16) | [@s1gnature](https://github.com/s1gnature)   | [@Hani-Levenshtein](https://github.com/Hani-Levenshtein)       | [@rose6649](https://github.com/rose6649)   |
