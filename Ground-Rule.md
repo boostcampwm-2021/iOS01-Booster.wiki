@@ -24,6 +24,8 @@ KEYWORD 목록
 축약어 지양(btn, img 금지!)
 한줄 길이 제한: Swift Lint Default 설정을 따름
 
+띄어쓰기는 4 space 기준
+
 ```swift
 /* 컨벤션 템플릿 */
 (열려있는 순서) 사이사이 띄어쓰기
