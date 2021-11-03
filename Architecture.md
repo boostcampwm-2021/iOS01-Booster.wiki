@@ -23,3 +23,6 @@
 
 - User
   앱 초기 화면에서 작성받는 사용자의 개인정보 모델. 해당 정보를 바탕으로 마이페이지 및 운동 기록(칼로리 계산)에 이용한다
+
+### RepositoryManager
+- Persistant 저장소와 ViewModel 간의 데이터 전달을 위한 Repository
