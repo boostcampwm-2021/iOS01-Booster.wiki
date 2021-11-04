@@ -6,7 +6,8 @@
 - [Branch](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Branch)
 ### Backlog
 - [🔨  Backlog](https://docs.google.com/spreadsheets/d/1S5EdxShTvbMlm1vKUJvCeXKAstnrtC1qxsXnpWWwBVc/edit?userstoinvite=hani_levenshtein@naver.com&actionButton=1#gid=0)
-
+### Architecture
+- [Architecture](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Architecture)
 ### Daily
 <details>
 <summary><a href="https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Daily-Scrum-&-%ED%9A%8C%EC%9D%98%EB%A1%9D">DailyScrum & 회의록</summary>
