@@ -33,7 +33,7 @@
 
 ### TroubleShooting
 <details>
-<summary>멘토링 피드백</summary>
+<summary>TroubleShooting</summary>
 <div markdown="1">
  <a href=><br>
 </div>
