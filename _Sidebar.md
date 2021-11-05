@@ -8,7 +8,7 @@
 - [🔨  Backlog](https://docs.google.com/spreadsheets/d/1S5EdxShTvbMlm1vKUJvCeXKAstnrtC1qxsXnpWWwBVc/edit?userstoinvite=hani_levenshtein@naver.com&actionButton=1#gid=0)
 ### Architecture
 - [Architecture](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Architecture)
-### Daily
+### Daily Scrum
 <details>
 <summary><a href="https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Daily-Scrum-&-%ED%9A%8C%EC%9D%98%EB%A1%9D">DailyScrum & 회의록</summary>
 <div markdown="1">
@@ -18,7 +18,7 @@
 </div>
 </details>
 
-### Daily
+### 멘토링 피드백
 <details>
 <summary>멘토링 피드백</summary>
 <div markdown="1">
