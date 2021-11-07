@@ -8,4 +8,4 @@
 |:-:|:-:|:-:|:-:|
 | [@KTH-INHA-16](https://github.com/KTH-INHA-16) | [@s1gnature](https://github.com/s1gnature)   | [@Hani-Levenshtein](https://github.com/Hani-Levenshtein)       | [@rose6649](https://github.com/rose6649)   |
 
-[📲 배포 링크](https://tiny.app.link/hYU4WHfrVkb)
+[배포 링크📲](https://tiny.app.link/hYU4WHfrVkb)
