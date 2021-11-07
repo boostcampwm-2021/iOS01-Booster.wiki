@@ -2,15 +2,14 @@
 <div align="center"><center>
 <img src="https://user-images.githubusercontent.com/48645631/139188593-436c66bd-eaa6-4275-88f3-fd425dbc9053.png"><br>
 
-[🌈 기획서](https://drive.google.com/file/d/1CNYS-sfW_2_-8XrEFUkVxtWWV8voyOw8/view?usp=sharing)
-
 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S014_김태훈 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S025_신명섭 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S050_이하원 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S060_최희주 |
 |:-:|:-:|:-:|:-:|
 | [@KTH-INHA-16](https://github.com/KTH-INHA-16) | [@s1gnature](https://github.com/s1gnature)   | [@Hani-Levenshtein](https://github.com/Hani-Levenshtein)       | [@rose6649](https://github.com/rose6649)   |
 
 </center></div>
 
-
+### 기획서
+[기획서🌈](https://drive.google.com/file/d/1CNYS-sfW_2_-8XrEFUkVxtWWV8voyOw8/view?usp=sharing)
 ### 데모 배포
 [Click To Install📲](https://tiny.app.link/hYU4WHfrVkb)
 
