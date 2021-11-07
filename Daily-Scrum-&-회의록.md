@@ -1,4 +1,4 @@
-| Week1📕 | [Week2📗](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D) | Week3📘 | Week4📙 | Week5📒 | Week6📚 |
+| Week1📕(https://github.com/boostcampwm-2021/iOS01-Booster/wiki/0%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [Week2📗](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D) | Week3📘 | Week4📙 | Week5📒 | Week6📚 |
 | -------- | -------- | -------- | -------- | -------- | -------- |
 | [Day1](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/0%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)| [Day6](https://github.com/boostcampwm-2021/iOS01-Booster/issues/8)
 | [Day2](https://github.com/boostcampwm-2021/iOS01-Booster/issues/2)| [Day7](https://github.com/boostcampwm-2021/iOS01-Booster/issues/9)
