@@ -9,7 +9,7 @@
 | [@KTH-INHA-16](https://github.com/KTH-INHA-16) | [@s1gnature](https://github.com/s1gnature)   | [@Hani-Levenshtein](https://github.com/Hani-Levenshtein)       | [@rose6649](https://github.com/rose6649)   |
 
 ### 데모 배포
-[배포 링크📲](https://tiny.app.link/hYU4WHfrVkb)
+[Click To Install📲](https://tiny.app.link/hYU4WHfrVkb)
 
 ### 데모 발표 영상
 |Week 2|Week 3|Week 4|Week 5|Week 6|
