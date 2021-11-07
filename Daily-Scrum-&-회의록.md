@@ -5,4 +5,4 @@
 | [Day3](https://github.com/boostcampwm-2021/iOS01-Booster/issues/3)| [Day8](https://github.com/boostcampwm-2021/iOS01-Booster/issues/11)
 | [Day4](https://github.com/boostcampwm-2021/iOS01-Booster/issues/5)| [Day9](https://github.com/boostcampwm-2021/iOS01-Booster/issues/15)
 | [Day5](https://github.com/boostcampwm-2021/iOS01-Booster/issues/6)| [Day10](https://github.com/boostcampwm-2021/iOS01-Booster/issues/26)
-| [Week1 회고록📝]() |
+| [Week1 회고록📝]() | [Week2 회고록📝](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
