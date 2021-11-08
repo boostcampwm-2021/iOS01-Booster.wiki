@@ -5,7 +5,8 @@ enum ResultType<Success, Failure: Error> {
         case failure(Failure)
     }
 ```
-Core Data Result Type 입니다. 저장하거나 불러오는 결과를 Result Type을 이용하게 됩니다.<br><br>
+Core Data Result Type 입니다. 저장하거나 불러오는 결과를 Result Type을 이용하게 됩니다.<br>
+associated type으로 ResultType이 정의되어있습니다.<br>
 
 ``` swift
 func save(value: [String: Any], type name: String, completion handler: @escaping (ResultType<Void, Error>) -> Void ) {
