@@ -6,6 +6,7 @@ enum ResultType<Success, Failure: Error> {
     }
 ```
 Core Data Result Type 입니다. 저장하거나 불러오는 결과를 Result Type을 이용하게 됩니다.<br><br>
+
 ``` swift
 func save(value: [String: Any], type name: String, completion handler: @escaping (ResultType<Void, Error>) -> Void ) {
         self.entityName = name
@@ -35,6 +36,7 @@ Core Data에 data를 저장하는 method입니다. <br>
 - name: Booster container에 저장된 entity를 불러오기 위한 name
 - handler: Result Type의 @escaping 클로저 정상적일 때는 `success` 오류가 있을 때는 `failure`입니다
 <br>
+
 ``` swift
     func fetch<DataType: NSManagedObject>(type name: String, completion handler: @escaping (ResultType<[DataType], Error>) -> Void) {
         self.entityName = name
