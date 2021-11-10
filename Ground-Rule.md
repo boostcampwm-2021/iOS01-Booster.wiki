@@ -40,17 +40,19 @@ computed property
 
 // MARK: - @IBOutlet
 
-// MARK: - Variables
+// MARK: - Properties
 
 // MARK: - Subscript
 
-// MARK: - viewDidLoad or init
+// MARK: - Init
+
+// MARK: - Life Cycles 
 
 // MARK: - @IBActions
 
 // MARK: - @objc
 
-// MARK: - functions
+// MARK: - Functions
 
 ```
 ## 아키텍쳐
