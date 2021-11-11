@@ -14,8 +14,8 @@
 ### 데모 배포
 |Week 2|Week 3|Week 4|Week 5|Week 6|
 |------|------|------|------|------|
-|[Click To Install📲](https://tiny.app.link/hYU4WHfrVkb)<br>
-<img width="120" alt="스크린샷 2021-11-05 오후 1 12 53" src="https://user-images.githubusercontent.com/48645631/140649288-00a08a6c-ba12-4c2e-afb3-77b9385c0963.png"><br> | [Click To Install📲](https://tiny.app.link/hYU4WHfrVkb)<br>
+|[Click To Install📲](https://tiny.app.link/hYU4WHfrVkb)<br> [Click To Install📲](https://tiny.app.link/hYU4WHfrVkb)<br>
+<img width="120" alt="스크린샷 2021-11-05 오후 1 12 53" src="https://user-images.githubusercontent.com/48645631/140649288-00a08a6c-ba12-4c2e-afb3-77b9385c0963.png"><br> |
 <img width="120" src="https://user-images.githubusercontent.com/48645631/141310619-46459cdb-87cd-4a54-ba55-effd9abf092b.png">|-|-|-|
 
 
