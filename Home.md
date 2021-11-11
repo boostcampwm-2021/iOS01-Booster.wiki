@@ -21,4 +21,4 @@
 ### 데모 발표 영상
 |Week 2|Week 3|Week 4|Week 5|Week 6|
 |------|------|------|------|------|
-|[🎥](https://www.youtube.com/watch?v=weWvCohSMUQ)|-|-|-|-|
+|[🎥](https://www.youtube.com/watch?v=weWvCohSMUQ)|[🎥](https://www.youtube.com/watch?v=u3YxLg3F7eI)|-|-|-|
