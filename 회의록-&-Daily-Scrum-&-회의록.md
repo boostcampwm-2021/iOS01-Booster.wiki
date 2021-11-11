@@ -3,7 +3,6 @@
 | [Day1](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/0%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)| [Day6](https://github.com/boostcampwm-2021/iOS01-Booster/issues/8)| [Day11](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/DailyScrum:-Day11)
 | [Day2](https://github.com/boostcampwm-2021/iOS01-Booster/issues/2)| [Day7](https://github.com/boostcampwm-2021/iOS01-Booster/issues/9)| [Day12](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/DailyScrum:-Day12)
 | [Day3](https://github.com/boostcampwm-2021/iOS01-Booster/issues/3)| [Day8](https://github.com/boostcampwm-2021/iOS01-Booster/issues/11) | [Day13](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/DailyScrum:-Day13)
-| [Day4](https://github.com/boostcampwm-2021/iOS01-Booster/issues/5)| [Day9](https://github.com/boostcampwm-2021/iOS01-Booster/issues/15) |
-[Day14](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/DailyScrum:-Day14)
+| [Day4](https://github.com/boostcampwm-2021/iOS01-Booster/issues/5)| [Day9](https://github.com/boostcampwm-2021/iOS01-Booster/issues/15) | [Day14](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/DailyScrum:-Day14)
 | [Day5](https://github.com/boostcampwm-2021/iOS01-Booster/issues/6)| [Day10](https://github.com/boostcampwm-2021/iOS01-Booster/issues/26)
 | [Week1 회고록📝]() | [Week2 회고록📝](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
