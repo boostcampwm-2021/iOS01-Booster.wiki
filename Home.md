@@ -12,7 +12,7 @@
 [기획서🌈](https://drive.google.com/file/d/1CNYS-sfW_2_-8XrEFUkVxtWWV8voyOw8/view?usp=sharing)
 
 ### 기술 공유 세션
-[🔍Week3]()
+[🔍Week3](https://drive.google.com/file/d/1yzXLGgz3OI3F2Udkm_ULzmmP1vXsVUq1/view?usp=sharing)
 
 ### 데모 배포
 |Week 2|Week 3|Week 4|Week 5|Week 6|
