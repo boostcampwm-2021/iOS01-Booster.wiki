@@ -57,7 +57,7 @@ computed property
 ```
 ## 아키텍쳐
 
-![](https://i.imgur.com/jjvuLwV.png)
+![아키텍쳐🔥🔥🔥](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Architecture)
 
 
 ## 화면(UI)
