@@ -9,9 +9,10 @@
     - <img src=https://i.imgur.com/Q76DZv1.png, width=500><br>
     - Repository가 없어짐으로 인해서 기존의 Clean-Architecture 라고 말할 수 없는 구조가 되었다.
     그러나 각 Manager들에 접근할 존재는 필요했고, 해당 로직을 ViewModel에서 모두 처리하기에는 ViewModel의 크기가 커지기에 UseCase를 남겨두고 해당 비지니스 로직을 UseCase에서 처리했다.
+
 ---
 
-- <img src=https://user-images.githubusercontent.com/48645631/144248939-f58d0138-5c62-4364-9dd7-20c73a4ec126.png, width=500><br>
+<img src=https://user-images.githubusercontent.com/48645631/144249075-529764d2-2dff-4def-b877-dbd6323d797a.png, width=500><br>
 
 - **MVVM, Usecase를 사용한 이유 ?**<br>
     View와 ViewController, ViewModel을 서로 분리하여 UIKit에 관계없이 View에 보여질 데이터들을
