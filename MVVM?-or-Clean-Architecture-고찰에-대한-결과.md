@@ -11,15 +11,15 @@
     그러나 각 Manager들에 접근할 존재는 필요했고, 해당 로직을 ViewModel에서 모두 처리하기에는 ViewModel의 크기가 커지기에 UseCase를 남겨두고 해당 비지니스 로직을 UseCase에서 처리했다.
 ---
 
-<img src=https://user-images.githubusercontent.com/48645631/144248579-392833ba-d138-4eac-bc5f-c7667a30f16d.png, width=500><br>
+<img src=https://user-images.githubusercontent.com/48645631/144248939-f58d0138-5c62-4364-9dd7-20c73a4ec126.png, width=500><br>
 
-- **MVVM, Usecase를 사용한 이유 ?**
+- **MVVM, Usecase를 사용한 이유 ?**<br>
     View와 ViewController, ViewModel을 서로 분리하여 UIKit에 관계없이 View에 보여질 데이터들을
     테스트 할 수 있는 구조를 위해 MVVM을 도입하였습니다.
     또한 ViewModel이 직접 각 Manager들에 접근하게 되면 ViewModel의 역할이 비대해지게 되므로
     이를 분리할 필요성 또한 느껴졌습니다.
 
-- **Singleton 형태의 Manager를 도입한 이유 ?**
+- **Singleton 형태의 Manager를 도입한 이유 ?**<br>
     HealthKit의 HKHealthStore와 CoreData의 Persistent 모두 앱의 생명주기와 유사하게
     길게 사용되는(long-lived objects) 객체들입니다.
 
