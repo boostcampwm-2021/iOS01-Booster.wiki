@@ -78,7 +78,7 @@ var rx: Observable<NWPath> {
 reachability를 Rx로 사용가능 하기 위해 정의
 
 # Managers
-### [HealthStoreManager (Deprecated)](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/HealthStoreManager-(Deprecated))
+[HealthStoreManager (Deprecated)](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/HealthStoreManager-(Deprecated))
 
 [CoreDataManager (Deprecated)](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Core-Data-Manager)
 
