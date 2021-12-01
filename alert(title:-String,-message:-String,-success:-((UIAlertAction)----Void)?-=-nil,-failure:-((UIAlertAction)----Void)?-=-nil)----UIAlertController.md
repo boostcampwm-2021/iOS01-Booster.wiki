@@ -1,6 +1,9 @@
 ### 형태
 ```swift
-alert(title: String, message: String, success: ((UIAlertAction) -> Void)? = nil, failure: ((UIAlertAction) -> Void)? = nil) -> UIAlertController
+alert(title: String,
+      message: String,
+      success: ((UIAlertAction) -> Void)? = nil,
+      failure: ((UIAlertAction) -> Void)? = nil) -> UIAlertController
 ```
 
 ### 내용
