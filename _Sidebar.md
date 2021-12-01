@@ -6,8 +6,15 @@
 - [Branch](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Branch)
 ### Backlog
 - [🔨  Backlog](https://docs.google.com/spreadsheets/d/1S5EdxShTvbMlm1vKUJvCeXKAstnrtC1qxsXnpWWwBVc/edit?userstoinvite=hani_levenshtein@naver.com&actionButton=1#gid=0)
+
 ### Architecture
-- [Architecture](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Architecture)
+<details>
+<summary>Architecture</summary>
+<div markdown="1">
+ <a href=https://github.com/boostcampwm-2021/iOS01-Booster/wiki/MVVM%3F-or-Clean-Architecture-%EA%B3%A0%EC%B0%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B2%B0%EA%B3%BC>MVVM? or Clean-Architecture 고찰에 대한 결과<br>
+</div>
+</details>
+
 ### 회의록 & DailyScrum & 회고록
 - [회의록 & DailyScrum & 회고록](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-&-Daily-Scrum-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
@@ -26,11 +33,3 @@
 
 ### Common Module
 - [Extensions](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Extensions)
-
-### TroubleShooting
-<details>
-<summary>TroubleShooting</summary>
-<div markdown="1">
- <a href=https://github.com/boostcampwm-2021/iOS01-Booster/wiki/MVVM%3F-or-Clean-Architecture-%EA%B3%A0%EC%B0%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B2%B0%EA%B3%BC>MVVM? or Clean-Architecture 고찰에 대한 결과<br>
-</div>
-</details>
