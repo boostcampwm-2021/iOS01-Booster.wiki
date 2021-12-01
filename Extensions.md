@@ -15,7 +15,7 @@
 - [bazaronite(size: CGFLoat) -> UIFont](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIFont.bazaronite)
 - [notoSansKR(_ font: NotoSans, _ size: CGFloat) -> UIFont](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIFont.notoSansKR)
 
-## UIButton<br>
+### UIButton<br>
 - [setBackgroundColor(color: UIColor, for state: UIControl.state)](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIButton.setBackgroundColor)
 
 ### NSAttributedString<br>
