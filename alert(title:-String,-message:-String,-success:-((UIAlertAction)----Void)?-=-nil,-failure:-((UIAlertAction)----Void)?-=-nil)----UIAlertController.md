@@ -1,5 +1,7 @@
 ### 형태
-`alert(title: String, message: String, success: ((UIAlertAction) -> Void)? = nil, failure: ((UIAlertAction) -> Void)? = nil) -> UIAlertController`
+```swift
+alert(title: String, message: String, success: ((UIAlertAction) -> Void)? = nil, failure: ((UIAlertAction) -> Void)? = nil) -> UIAlertController
+```
 
 ### 내용
 UIAlertController를 두개의 선택지(확인, 취소)로 만들 수 있는 Alert이며 `.alert` 형식입니다.<br>
