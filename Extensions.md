@@ -3,6 +3,9 @@
 - [simpleAlert(title: String, message msg: String) -> UIAlertController](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIAlertController.simpleAlert)
 - [alert(title: String, message: String, success: ((UIAlertAction) -> Void)? = nil, failure: ((UIAlertAction) -> Void)? = nil) -> UIAlertController](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/alert(title:-String,-message:-String,-success:-((UIAlertAction)----Void)%3F-=-nil,-failure:-((UIAlertAction)----Void)%3F-=-nil)----UIAlertController)
 
+
+
+
 ### UIColor<br>
 - [var redValue: CGFloat](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor.redValue)
 - [var greenValue: CGFloat](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor.greenValue)
@@ -21,7 +24,24 @@
 ### NSAttributedString<br>
 - [makeAttributedString(text: String, font: UIFont, color: UIColor) -> NSAttributedString](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/NSAttributedString.makeAttributedString)
 
+### UIResponder
+```swift
+//
+//  UIResponder+Extension.swift
+//  Booster
+//
+//  Created by Hani on 2021/11/08.
+//
 
+import UIKit
+
+extension UIResponder {
+    static var identifier: String {
+        String(describing: self)
+    }
+}
+
+```
 ### TimeInterval
 ```swift
 extension TimeInterval {
