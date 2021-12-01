@@ -7,6 +7,9 @@
 ### Backlog
 - [🔨  Backlog](https://docs.google.com/spreadsheets/d/1S5EdxShTvbMlm1vKUJvCeXKAstnrtC1qxsXnpWWwBVc/edit?userstoinvite=hani_levenshtein@naver.com&actionButton=1#gid=0)
 
+### Common Module
+- [Extensions](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Extensions)
+
 ### Architecture
 <details>
 <summary>Architecture</summary>
@@ -30,6 +33,3 @@
  <a href="https://github.com/boostcampwm-2021/iOS01-Booster/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%ED%94%BC%EB%93%9C%EB%B0%B1-3%EC%A3%BC%EC%B0%A8">Week3<br>
 </div>
 </details>
-
-### Common Module
-- [Extensions](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Extensions)
