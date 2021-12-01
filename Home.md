@@ -163,4 +163,35 @@ extension ViewController:
 @IBAction func buttonDidTap(_ sender: UIButton) {
 }
 ```
+
+## 테스트 코드 컨벤션
+> given, when, then 방식을 토대로 합니다
+
+final class XXXXXXXTests: XCTestCase {
+
+    var model: Model! // 테스트에서 공통적으로 사용할 모델이 있다면 상단에 적어줄 것. 테스트할 모델이 많으면 XXXXXXXTests를 여러 개로 분리하여 작성해도 좋을 듯
+
+    override func setUpWithError() throws { // 모델 초기화
+        model = Model()
+    }
+
+    override func tearDownWithError() throws { // 모델 돌려놓기.   테스트 코드의 동작 순서는 setUpWithError -> test -> tearDownWithError 가 반복되기 때문에 모델을 초기화 해줘야함
+        model = nil
+    }
+
+    func test_통계추가_성공() throws { // 통계추가라는 테스트를 추가할 때는 성공해야 테스트 성공인지 실패해야 테스트 성공인지 명시해주면 좋을 듯
+        // given 테스트를 위한 빌드업 부분. 이 부분에서는 "통계추가"하기 전에 해야할 작업들을 한다.
+			
+        // when  "통계추가"에 대한 부분을 여기서 작성하면 됨. 그 결과를 변수를 받아놓고 then에서 테스트
+     
+
+        // then XC~ 로 테스트 마무리
+
+    }
+		
+		func test_통계하나도없을때_최대값통계_리턴_실패() throws {}
+
+	// given, when, then주석을 빼놓지 않고 적어야 세 부분이 명확히 나눠져 보일 수 있다.
+
+
 ---
