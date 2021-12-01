@@ -58,7 +58,7 @@ KEYWORD 목록
 - `docs:` readme와 관련된 문서 작성 및 수정이 있을 때 사용합니다.
 
 ## 코드 컨벤션(Swift Lint)
-[GitHub - StyleShare/swift-style-guide: StyleShare에서 작성한 Swift 한국어 스타일 가이드](https://github.com/StyleShare/swift-style-guide#%EB%B3%80%EC%88%98)을 토대로 팀에 맞게 커스텀
+[GitHub - StyleShare/swift-style-guide: StyleShare에서 작성한 Swift 한국어 스타일 가이드](https://github.com/StyleShare/swift-style-guide#%EB%B3%80%EC%88%98)를 토대로 팀에 맞게 커스텀
 > 안쓰는 Mark:- 주석은 삭제해서 올리기
 
 - 축약어 지양(btn, img 금지!)
