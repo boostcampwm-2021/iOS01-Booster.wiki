@@ -133,7 +133,7 @@ final class HealthStoreManager {
     
 }
 ```
-[Core Data Manager(a.k.a repository manager)](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Core-Data-Manager)
+[Core Data Manager(desperated)](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Core-Data-Manager)
 
 ### HealthKitManager
 ```swift
