@@ -1,4 +1,4 @@
-## redValue<br>
+
 ### 형태
 `var redValue: CGFloat`<br>
 
