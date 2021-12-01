@@ -7,8 +7,8 @@
 ### Backlog
 - [🔨  Backlog](https://docs.google.com/spreadsheets/d/1S5EdxShTvbMlm1vKUJvCeXKAstnrtC1qxsXnpWWwBVc/edit?userstoinvite=hani_levenshtein@naver.com&actionButton=1#gid=0)
 
-### Common Module
-- [Extensions](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Extensions)
+### 공통 모듈
+- [공통 모듈](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/%EA%B3%B5%ED%86%B5-%EB%AA%A8%EB%93%88)
 
 ### 구현 설명 및 기능 정리
 - [기능 정리 & 설명 링크](https://amusing-syzygy-b9c.notion.site/e6ef42b8569f406aac04321365e15386)
