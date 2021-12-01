@@ -1,4 +1,3 @@
-## greenValue<br>
 ### 형태
 `var greenValue: CGFloat`<br>
 
