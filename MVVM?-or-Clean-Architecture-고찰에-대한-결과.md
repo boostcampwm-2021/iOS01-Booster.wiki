@@ -12,7 +12,7 @@
 
 ---
 
-<img src=https://user-images.githubusercontent.com/48645631/144249075-529764d2-2dff-4def-b877-dbd6323d797a.png, width=500><br>
+<img src=https://user-images.githubusercontent.com/48645631/144249075-529764d2-2dff-4def-b877-dbd6323d797a.png><br>
 
 - **MVVM, Usecase를 사용한 이유 ?**<br>
     View와 ViewController, ViewModel을 서로 분리하여 UIKit에 관계없이 View에 보여질 데이터들을
