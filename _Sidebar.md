@@ -11,7 +11,7 @@
 - [Extensions](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/Extensions)
 
 ### 구현 설명 및 기능 정리
-- [링크](https://amusing-syzygy-b9c.notion.site/e6ef42b8569f406aac04321365e15386)
+- [기능 정리 & 설명 링크](https://amusing-syzygy-b9c.notion.site/e6ef42b8569f406aac04321365e15386)
 
 ### Architecture
 <details>
