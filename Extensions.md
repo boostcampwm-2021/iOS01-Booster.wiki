@@ -7,6 +7,9 @@
 - [static let boosterOrange: UIColor](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor-Extension)
 - [static let boosterLabel: UIColor](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor-Extension)
 - [static let boosterBackground: UIColor](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor-Extension)
+- [var redValue: CGFloat](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor.redValue)
+- [var greenValue: CGFloat](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor.greenValue)
+- [var blueValue: CGFloat](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIColor.blueValue)
 
 ### UIFont<br>
 - [bazaronite(size: CGFLoat) -> UIFont](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/UIFont.bazaronite)
