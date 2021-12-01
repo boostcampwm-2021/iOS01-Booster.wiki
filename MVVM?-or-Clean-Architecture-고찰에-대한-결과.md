@@ -9,20 +9,27 @@
     - <img src=https://i.imgur.com/Q76DZv1.png, width=500><br>
     - Repository가 없어짐으로 인해서 기존의 Clean-Architecture 라고 말할 수 없는 구조가 되었다.
     그러나 각 Manager들에 접근할 존재는 필요했고, 해당 로직을 ViewModel에서 모두 처리하기에는 ViewModel의 크기가 커지기에 UseCase를 남겨두고 해당 비지니스 로직을 UseCase에서 처리했다.
-- 최종 v1
-    - <img src=https://i.imgur.com/jWSc76d.png, width=500><br>
+---
+<img src=https://user-images.githubusercontent.com/48645631/144248579-392833ba-d138-4eac-bc5f-c7667a30f16d.png, width=500><br>
 
-### HealthStoreManager, CoreDataManager를 싱글톤으로 구현한 이유?
-- 싱글톤으로 가져간 이유?
-    - HealthKit의 HKHealthStore와 CoreData의 Persistent 모두 앱의 생명주기와 유사하게 길게 사용되는(long-lived objects) 객체들이다.
+- **MVVM, Usecase를 사용한 이유 ?**
+    View와 ViewController, ViewModel을 서로 분리하여 UIKit에 관계없이 View에 보여질 데이터들을
+    테스트 할 수 있는 구조를 위해 MVVM을 도입하였습니다.
+    또한 ViewModel이 직접 각 Manager들에 접근하게 되면 ViewModel의 역할이 비대해지게 되므로
+    이를 분리할 필요성 또한 느껴졌습니다.
 
-        이것들을 필요할 때마다 객체들을 인스턴스화하여 사용하고 deinit시키기 보다는
-        객체를 한번 만들고 난 후 해당 객체의 레퍼런스를 넘겨 이용하는 것이 오히려 좋다고 한다.
-        
-        오히려 매번 필요할 때마다 인스턴스화 시켜서 접근한다면 여러 곳에서 접근 할 여지가 생기고 메모리 누수 또한 싱글톤에 비해 더 많이 생길 수 있다.
-        
-        > 출처: [Setting Up HealthKit](https://developer.apple.com/documentation/healthkit/setting_up_healthkit), [Setting Up Core Data Stack](https://developer.apple.com/documentation/coredata/setting_up_a_core_data_stack)
+- **Singleton 형태의 Manager를 도입한 이유 ?**
 
-- 주의사항
-    - 기본적으로 CoreData는 main 스레드에서 동작한다.
-    CoreData의 경우에는 `backgroundContext.perform` 을 수행하였을 때 같은 시기에 같은 Data를 작성하게 되면 오류가 발생한다고 한다.
+    HealthKit의 HKHealthStore와 CoreData의 Persistent 모두 앱의 생명주기와 유사하게
+    길게 사용되는(long-lived objects) 객체들입니다.
+
+    필요할 때마다 객체들을 인스턴스화하여 만들고 난 후 해당 객체의 레퍼런스를 넘겨 이용하는 것보다,
+    앱 전반적으로 CoreData와 HealthKit을 계속 접근하고 있어 싱글톤으로 만드는 것이 더 좋은 선택
+    이라고 생각했습니다. 
+
+    You need only a single HealthKit store per app. These are long-lived objects;
+    you create the store once, and keep a reference for later use. -  Setting Up HealthKit
+   
+   Typically, you initialize Core Data during your app’s startup. Create the persistent 
+   container as a lazy variable to defer instantiation until its first use in your app’s delegate.
+   - Setting Up Core Data Stack
