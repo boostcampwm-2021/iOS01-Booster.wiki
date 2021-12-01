@@ -11,7 +11,7 @@
 ### 회의록 & DailyScrum & 회고록
 - [회의록 & DailyScrum & 회고록](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-&-Daily-Scrum-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-### 기능 정리
+### 구현 설명 및 기능 정리
 - [링크](https://amusing-syzygy-b9c.notion.site/e6ef42b8569f406aac04321365e15386)
 
 ### 멘토링 피드백
