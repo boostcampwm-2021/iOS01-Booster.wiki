@@ -167,6 +167,7 @@ extension ViewController:
 ## 테스트 코드 컨벤션
 > given, when, then 방식을 토대로 합니다
 
+```swift
 final class XXXXXXXTests: XCTestCase {
 
     var model: Model! // 테스트에서 공통적으로 사용할 모델이 있다면 상단에 적어줄 것. 테스트할 모델이 많으면 XXXXXXXTests를 여러 개로 분리하여 작성해도 좋을 듯
@@ -192,6 +193,6 @@ final class XXXXXXXTests: XCTestCase {
 		func test_통계하나도없을때_최대값통계_리턴_실패() throws {}
 
 	// given, when, then주석을 빼놓지 않고 적어야 세 부분이 명확히 나눠져 보일 수 있다.
-
+```
 
 ---
