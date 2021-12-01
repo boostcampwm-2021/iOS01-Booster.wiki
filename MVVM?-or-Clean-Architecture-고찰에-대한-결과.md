@@ -29,7 +29,7 @@
     이라고 생각했습니다. 
 
     > You need only a single HealthKit store per app. These are long-lived objects;
-    > you create the store once, and keep a reference for later use. -  Setting Up HealthKit
+    > you create the store once, and keep a reference for later use. -  [Setting Up HealthKit](https://developer.apple.com/documentation/healthkit/setting_up_healthkit)
    
     > Typically, you initialize Core Data during your app’s startup. Create the persistent 
-    > container as a lazy variable to defer instantiation until its first use in your app’s delegate. - Setting Up Core Data Stack
+    > container as a lazy variable to defer instantiation until its first use in your app’s delegate. - [Setting Up Core Data Stack](https://developer.apple.com/documentation/coredata/setting_up_a_core_data_stack)
