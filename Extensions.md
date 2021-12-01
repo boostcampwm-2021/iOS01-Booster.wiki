@@ -556,3 +556,6 @@ final class HealthKitManager {
         }
     }
 ```
+- 불러오기는 모두 다 불러오는 fetch & NSPredicate 사용하는 일부 fetch
+- 저장은 일반적인 save & update 가능
+- 삭제는 일부 delete & all delete
