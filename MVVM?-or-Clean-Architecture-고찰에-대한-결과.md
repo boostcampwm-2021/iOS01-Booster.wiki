@@ -32,5 +32,4 @@
     > you create the store once, and keep a reference for later use. -  Setting Up HealthKit
    
     > Typically, you initialize Core Data during your app’s startup. Create the persistent 
-    > container as a lazy variable to defer instantiation until its first use in your app’s delegate.
-    > - Setting Up Core Data Stack
+    > container as a lazy variable to defer instantiation until its first use in your app’s delegate. - Setting Up Core Data Stack
