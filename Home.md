@@ -102,8 +102,8 @@ guard let value = value
 else { return }
 
 guard let value = value,
-			let value = value,
-			let value = value
+      let value = value,
+      let value = value
 else { return }
 
 ```
@@ -114,9 +114,9 @@ else { return }
 // 파라미터가 3개 이상일 경우 들여쓰기를 합니다!
 
 let frame = CGRect(x: 0
-		               y: 0
-		               width: 0
-		               height: 0)
+                   y: 0
+                   width: 0
+                   height: 0)
 ```
 
 - 기본 변수들에 대해서는 self. 키워드를 사용하지 않습니다
@@ -140,11 +140,11 @@ struct {
 
 class ViewController: UIViewController {
   // MARK: - IBOutlet
-	@IBOutlet button: UIButton
+  @IBOutlet button: UIButton
 
   // MARK: - Variables
-	var name: String
-	var number: Int
+  var name: String
+  var number: Int
 }
 
 // MARK: - TableView Delegate ....
