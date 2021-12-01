@@ -60,10 +60,9 @@ KEYWORD 목록
 
 ## 코드 컨벤션(Swift Lint)
 [GitHub - StyleShare/swift-style-guide: StyleShare에서 작성한 Swift 한국어 스타일 가이드](https://github.com/StyleShare/swift-style-guide#%EB%B3%80%EC%88%98)
+> 안쓰는 Mark:- 주석은 삭제해서 올리기
 
-축약어 지양(btn, img 금지!)
-한줄 길이 제한: Swift Lint Default 설정을 따름
-
+- 축약어 지양(btn, img 금지!)
 ```swift
 /* 컨벤션 템플릿 */
 (열려있는 순서) 사이사이 띄어쓰기
