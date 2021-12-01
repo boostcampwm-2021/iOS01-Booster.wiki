@@ -91,7 +91,75 @@ computed property
 // MARK: - functions
 
 ```
+- 들여쓰기는 4칸으로 (기본디폴트) 한다.
 
+```swift
+// 들여쓰기 코드켄벤션 4칸, let에 들여쓰기 맞추기.
+// return만 있으면 else까지 맨 뒤에 써주기.
 
+guard let value = value
+else { return }
 
+guard let value = value,
+			let value = value,
+			let value = value
+else { return }
+
+```
+
+- 파라미터 3개 이상일 경우 아래와 같이 들여쓰기 한다.
+
+```swift
+// 파라미터가 3개 이상일 경우 들여쓰기를 합니다!
+
+let frame = CGRect(x: 0
+		               y: 0
+		               width: 0
+		               height: 0)
+```
+
+- 기본 변수들에 대해서는 self. 키워드를 사용하지 않습니다
+
+```swift
+// self가 꼭 필요할 때만 쓰자 (ex. 클로저 캡쳐, 쓰레드 등)
+
+closure { [weak self] _ in 
+// self 사용 가능!
+
+}
+```
+
+- 모든 타입체 안에서 공백을 띄우지 않는다. extension은 한칸 띄우고 작성한다. (MARK 달기)
+
+```swift
+struct {
+	let name: String
+	let number : Int
+}
+
+class ViewController: UIViewController {
+  // MARK: - IBOutlet
+	@IBOutlet button: UIButton
+
+  // MARK: - Variables
+	var name: String
+	var number: Int
+}
+
+// MARK: - TableView Delegate ....
+extension ViewController: ... {
+}
+
+// MARK: - CollectionView Delegate .....
+extension ViewController: 
+}
+```
+
+- Action Event :  (주어 + 동사 + 목적어)
+
+```swift
+// DidTap. DidTapped 댓츠 노노
+@IBAction func buttonDidTap(_ sender: UIButton) {
+}
+```
 ---
