@@ -190,9 +190,9 @@ final class XXXXXXXTests: XCTestCase {
 
     }
 		
-		func test_통계하나도없을때_최대값통계_리턴_실패() throws {}
+    func test_통계하나도없을때_최대값통계_리턴_실패() throws {}
 
-	// given, when, then주석을 빼놓지 않고 적어야 세 부분이 명확히 나눠져 보일 수 있다.
+    // given, when, then주석을 빼놓지 않고 적어야 세 부분이 명확히 나눠져 보일 수 있다.
 ```
 
 ---
