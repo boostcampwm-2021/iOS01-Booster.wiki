@@ -63,6 +63,20 @@ extension TimeInterval {
 }
 ```
 
+# NWPathMonitor
+``` swift
+var rx: Observable<NWPath> {
+    Observable.create { [weak self] observer in
+      self?.pathUpdateHandler = { path in
+        observer.onNext(path)
+      }
+      self?.start(queue: DispatchQueue.global())
+      return Disposables.create { self?.cancel() }
+    }
+  }
+```
+reachability를 Rx로 사용가능 하기 위해 정의
+
 # Managers
 ### HealthStoreManager (Deprecated)
 
