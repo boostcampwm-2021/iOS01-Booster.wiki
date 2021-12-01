@@ -31,3 +31,6 @@
  <a href=https://github.com/boostcampwm-2021/iOS01-Booster/wiki/MVVM%3F-or-Clean-Architecture-%EA%B3%A0%EC%B0%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B2%B0%EA%B3%BC>MVVM? or Clean-Architecture 고찰에 대한 결과<br>
 </div>
 </details>
+
+### 팀 정리
+- [노션 링크](https://amusing-syzygy-b9c.notion.site/e6ef42b8569f406aac04321365e15386)
