@@ -63,7 +63,7 @@ extension TimeInterval {
 }
 ```
 
-# NWPathMonitor
+### NWPathMonitor
 ``` swift
 var rx: Observable<NWPath> {
     Observable.create { [weak self] observer in
