@@ -11,7 +11,7 @@
 - [공통 모듈](https://github.com/boostcampwm-2021/iOS01-Booster/wiki/%EA%B3%B5%ED%86%B5-%EB%AA%A8%EB%93%88)
 
 ### 구현 설명 및 기능 정리
-- [기능 정리 & 설명 링크](https://amusing-syzygy-b9c.notion.site/e6ef42b8569f406aac04321365e15386)
+- [기능 정리 & 설명 링크](https://amusing-syzygy-b9c.notion.site/40d710b6ff6a4f2a903903d141127a15)
 
 ### Architecture
 <details>
