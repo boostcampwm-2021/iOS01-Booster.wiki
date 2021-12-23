@@ -8,6 +8,9 @@
 
 </center></div>
 
+### 앱 배포 링크
+✨[앱스토어 booster 링크](https://apps.apple.com/kr/app/booster/id1601037506?l=en)✨
+
 ### 기획서
 [기획서🌈](https://drive.google.com/file/d/1CNYS-sfW_2_-8XrEFUkVxtWWV8voyOw8/view?usp=sharing)
 
